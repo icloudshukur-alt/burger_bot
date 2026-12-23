@@ -1,2 +1,2 @@
-# burger_bot
+# burger_bot.py
 ooo
